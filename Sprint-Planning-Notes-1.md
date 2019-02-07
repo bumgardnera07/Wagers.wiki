@@ -1,1 +1,0 @@
-so that people can follow progress and jump in when they can
