@@ -11,4 +11,7 @@
 * the others can work through tutorials in story #12 and review the skeleton code to catch up
 
 # sprint retrospective
-* 
+* George: excited we have a skeleton app to build upon
+* Matt
+  * Flutter dev experience is pretty good (errors from compiler and runtime)
+  * debugging via a connected device is much faster than an emulator
