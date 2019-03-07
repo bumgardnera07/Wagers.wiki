@@ -8,6 +8,7 @@
   1. UI-driven design so build app with mocked data first
   2. integrate Firestore with single tenant/group
   3. have testers acquire the beta app from official App Stores
+* sprint planning meetings will move to Sunday night
 
 # sprint planning
 * Matt will work on unit testing story #16
